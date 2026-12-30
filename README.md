@@ -21,10 +21,12 @@ My background in occupational safety taught me how to spot hazards before incide
 
 ---
 
-### 📂 Featured Projects *(Coming Soon)*
-* **`security-policy-suite`** — Sample organizational policies (Access Control, Acceptable Use, Incident Response) written in clean Markdown.
-* **`iso-27001-gap-analysis`** — Risk assessment templates, checklists, and sample risk register.
-* **`security-plus-notes`** — Study notes and key concepts as I prepare for CompTIA Security+.
+## 📂 Featured Projects (2027 GRC Portfolio Roadmap)
+* **`security-policy-suite`** — Board-ready security policies (Acceptable Use, Incident Response, Access Control, & Data Classification) for a fictional organization. *(In Progress)*
+* **`iso-27001-gap-analysis`** — Mapping current-state controls against ISO 27001 Annex A, with gap flags and remediation documentation. *(Planned)*
+* **`nist-risk-assessment-register`** — Full asset risk assessment using the NIST RMF (likelihood, impact, & Risk Register). *(Planned)*
+* **`third-party-vendor-risk-assessment`** — Supply chain risk questionnaire, scoring rubric, and risk ratings for three fictional vendors. *(Planned)*
+* **`security-awareness-training-program`** — Employee security awareness plan, simulated phishing campaign metrics, and follow-up training recommendations. *(Planned)*
 
 ---
 
